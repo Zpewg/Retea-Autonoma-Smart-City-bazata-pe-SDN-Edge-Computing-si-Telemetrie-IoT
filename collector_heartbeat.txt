@@ -1,0 +1,4 @@
+ticks=554
+run=run_20261222_225906
+ciclu 277 terminat
+at=Tue Dec 22 23:22:06 2026 GMT+0200

@@ -30,9 +30,7 @@ class Controller:
         return r
 
 
-def raw_request(method, path, token, host="localhost", port=58000, body=None):
-    """Cerere trimisă direct pe socket, pentru răspunsuri cu antet HTTP stricat.
-    Întoarce (antet, corp) fără nicio parsare HTTP."""
+def raw_request(method, path, token, host="localhost", port=58000, body=None, timeout=10):
     payload = json.dumps(body) if body is not None else ""
     req = (
         f"{method} /api/v1{path} HTTP/1.1\r\n"
@@ -42,17 +40,58 @@ def raw_request(method, path, token, host="localhost", port=58000, body=None):
         f"Content-Length: {len(payload)}\r\n"
         f"Connection: close\r\n\r\n{payload}"
     )
-    s = socket.create_connection((host, port), timeout=10)
+    s = socket.create_connection((host, port), timeout=timeout)
     s.sendall(req.encode())
     data = b""
+    expected = None
     try:
         while True:
             chunk = s.recv(4096)
             if not chunk:
                 break
             data += chunk
+            if b"\r\n\r\n" in data:
+                head, _, body_bytes = data.partition(b"\r\n\r\n")
+                if expected is None:
+                    expected = 0
+                    for line in head.decode(errors="replace").split("\r\n")[1:]:
+                        if line.lower().startswith("content-length:"):
+                            expected = int(line.split(":", 1)[1].strip())
+                if len(body_bytes) >= expected:
+                    break
     except socket.timeout:
         pass
-    s.close()
+    finally:
+        s.close()
     head, _, body_bytes = data.partition(b"\r\n\r\n")
     return head.decode(errors="replace"), body_bytes.decode(errors="replace")
+
+
+def _status(head):
+    parts = head.split("\r\n")[0].split()
+    return parts[1] if len(parts) > 1 else "?"
+
+
+def api(c, method, path, body=None):
+    """GET: încearcă requests, apoi citire brută. POST/PUT/DELETE: doar brut, o singură dată."""
+    if c.token is None:
+        c.login()
+    for attempt in (1, 2):
+        if method == "GET":
+            try:
+                r = c.request("GET", path)
+                status, text = str(r.status_code), r.text
+            except requests.exceptions.ConnectionError:
+                head, text = raw_request("GET", path, c.token)
+                status = _status(head)
+        else:
+            head, text = raw_request(method, path, c.token, body=body)
+            status = _status(head)
+        if status == "401" and attempt == 1:     # ticket expirat: nimic nu s-a executat
+            c.login()
+            continue
+        break
+    try:
+        return status, json.loads(text)
+    except ValueError:
+        return status, text

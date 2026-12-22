@@ -1,0 +1,577 @@
+run,cycle,real_ms,uptime_s,router,acl,seq,action,matches,rule,label
+run_20261222_225906,25,1797973266522,9771,Router-A,1,10,permit,2302,any,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,20,permit,2573,icmp any any echo-reply,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,70,permit,1571,tcp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,20,permit,2019,icmp any any echo-reply,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,70,permit,1017,tcp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,IOT_IN,35,permit,6839,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,IOT_IN,36,permit,422,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,20,permit,701,icmp any any echo-reply,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,70,permit,512,tcp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,10,permit,13348,icmp any any echo,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,20,permit,898,icmp any any echo-reply,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,70,permit,5720,tcp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,25,1797973266522,9771,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,1,10,permit,2304,any,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,20,permit,2574,icmp any any echo-reply,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,70,permit,1571,tcp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,20,permit,2020,icmp any any echo-reply,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,70,permit,1019,tcp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,IOT_IN,35,permit,6839,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,IOT_IN,36,permit,423,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,20,permit,702,icmp any any echo-reply,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,70,permit,512,tcp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,10,permit,13359,icmp any any echo,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,20,permit,899,icmp any any echo-reply,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,70,permit,5723,tcp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,26,1797973271532,9776,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,20,permit,2585,icmp any any echo-reply,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,70,permit,1577,tcp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,20,permit,2022,icmp any any echo-reply,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,70,permit,1025,tcp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,IOT_IN,35,permit,6839,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,IOT_IN,36,permit,423,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,20,permit,704,icmp any any echo-reply,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,70,permit,514,tcp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,10,permit,13391,icmp any any echo,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,20,permit,904,icmp any any echo-reply,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,70,permit,5754,tcp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,27,1797973276523,9780,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,20,permit,2585,icmp any any echo-reply,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,70,permit,1581,tcp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,20,permit,2027,icmp any any echo-reply,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,70,permit,1027,tcp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,IOT_IN,35,permit,6844,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,IOT_IN,36,permit,423,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,20,permit,705,icmp any any echo-reply,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,70,permit,514,tcp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,10,permit,13407,icmp any any echo,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,20,permit,904,icmp any any echo-reply,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,70,permit,5757,tcp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,28,1797973281531,9785,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,20,permit,2587,icmp any any echo-reply,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,70,permit,1589,tcp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,20,permit,2030,icmp any any echo-reply,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,70,permit,1029,tcp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,IOT_IN,35,permit,6855,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,IOT_IN,36,permit,423,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,20,permit,706,icmp any any echo-reply,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,70,permit,514,tcp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,10,permit,13429,icmp any any echo,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,20,permit,904,icmp any any echo-reply,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,70,permit,5762,tcp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,29,1797973286522,9789,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,20,permit,2587,icmp any any echo-reply,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,70,permit,1593,tcp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,20,permit,2030,icmp any any echo-reply,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,70,permit,1033,tcp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,IOT_IN,35,permit,6855,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,IOT_IN,36,permit,424,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,20,permit,706,icmp any any echo-reply,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,70,permit,514,tcp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,10,permit,13431,icmp any any echo,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,20,permit,904,icmp any any echo-reply,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,70,permit,5766,tcp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,30,1797973291533,9793,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,20,permit,2590,icmp any any echo-reply,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,70,permit,1593,tcp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,20,permit,2031,icmp any any echo-reply,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,70,permit,1035,tcp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,IOT_IN,35,permit,6855,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,IOT_IN,36,permit,424,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,20,permit,706,icmp any any echo-reply,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,70,permit,514,tcp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,10,permit,13441,icmp any any echo,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,20,permit,906,icmp any any echo-reply,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,70,permit,5767,tcp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,31,1797973296525,9798,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,20,permit,2596,icmp any any echo-reply,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,70,permit,1597,tcp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,20,permit,2033,icmp any any echo-reply,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,70,permit,1037,tcp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,IOT_IN,35,permit,6855,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,IOT_IN,36,permit,424,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,20,permit,706,icmp any any echo-reply,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,70,permit,514,tcp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,10,permit,13451,icmp any any echo,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,20,permit,907,icmp any any echo-reply,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,70,permit,5770,tcp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,32,1797973301530,9802,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,20,permit,2597,icmp any any echo-reply,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,70,permit,1601,tcp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,20,permit,2039,icmp any any echo-reply,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,70,permit,1043,tcp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,IOT_IN,35,permit,6870,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,IOT_IN,36,permit,425,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,20,permit,708,icmp any any echo-reply,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,70,permit,517,tcp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,10,permit,13480,icmp any any echo,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,20,permit,907,icmp any any echo-reply,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,70,permit,5780,tcp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,33,1797973306522,9807,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,20,permit,2598,icmp any any echo-reply,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,70,permit,1610,tcp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,20,permit,2039,icmp any any echo-reply,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,70,permit,1043,tcp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,IOT_IN,35,permit,6871,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,IOT_IN,36,permit,425,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,20,permit,708,icmp any any echo-reply,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,70,permit,517,tcp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,10,permit,13487,icmp any any echo,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,20,permit,907,icmp any any echo-reply,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,70,permit,5788,tcp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,34,1797973311522,9811,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,1,10,permit,2310,any,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,20,permit,2598,icmp any any echo-reply,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,70,permit,1612,tcp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,20,permit,2039,icmp any any echo-reply,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,70,permit,1047,tcp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,IOT_IN,35,permit,6871,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,IOT_IN,36,permit,425,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,20,permit,708,icmp any any echo-reply,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,70,permit,517,tcp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,10,permit,13488,icmp any any echo,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,20,permit,907,icmp any any echo-reply,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,70,permit,5791,tcp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,35,1797973316522,9816,Router-D,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,1,10,permit,2318,any,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,20,permit,2605,icmp any any echo-reply,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,70,permit,1614,tcp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-A,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,10,permit,0,icmp any any echo,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,20,permit,2042,icmp any any echo-reply,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,70,permit,1049,tcp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-B,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,IOT_IN,10,permit,0,udp any eq bootpc any eq bootps,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,IOT_IN,20,permit,1011,tcp 192.168.50.128 0.0.0.127 host 192.168.70.10 eq 1883,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,IOT_IN,30,permit,6,icmp 192.168.50.128 0.0.0.127 host 192.168.70.10,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,IOT_IN,35,permit,6871,icmp 192.168.50.128 0.0.0.127 host 192.168.70.11 echo-reply,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,IOT_IN,36,permit,425,udp 192.168.50.128 0.0.0.127 eq 123 host 200.0.0.2 eq 123,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,IOT_IN,40,permit,2,icmp 192.168.50.128 0.0.0.127 host 192.168.50.129,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,IOT_IN,50,deny,19,ip any any log,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,10,permit,4,icmp any any echo,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,20,permit,711,icmp any any echo-reply,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,70,permit,519,tcp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-C,MON_IN,100,permit,0,ip any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,10,permit,13526,icmp any any echo,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,20,permit,913,icmp any any echo-reply,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,30,permit,0,tcp any any eq 1883,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,40,permit,0,udp any any eq domain,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,50,permit,0,udp any any eq 123,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,60,permit,0,udp any any eq bootps,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,70,permit,5820,tcp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,80,permit,0,udp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,90,permit,0,icmp any any,normal
+run_20261222_225906,36,1797973321527,9820,Router-D,MON_IN,100,permit,0,ip any any,normal

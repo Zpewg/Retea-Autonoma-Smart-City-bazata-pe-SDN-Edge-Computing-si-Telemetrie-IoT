@@ -1,0 +1,5 @@
+run,cycle,real_ms,uptime_s,router,ospf_neighbors,ospf_full,collect_ms,label
+run_20261222_225906,277,1797974526898,10835,Router-A,3,3,3,normal
+run_20261222_225906,277,1797974526898,10835,Router-B,2,2,1,normal
+run_20261222_225906,277,1797974526898,10835,Router-C,2,2,2,normal
+run_20261222_225906,277,1797974526898,10835,Router-D,1,1,1,normal
